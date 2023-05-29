@@ -1,9 +1,11 @@
-## 1.00
-(30 April 2023)
- - Trial
- - Trial 2
+# 1.01
+(29 May 2023)
+ - New UI for Blupsheets SQL.
+ - Notification Box For Analyzer comes with New UI.
 
-## 1.01
-(30 April 2023)
- - Trial
- - Trial 2
+**Bug fixes:**
+ - Code Editor is not opening sometimes through the blup node.
+ - Feedback Form Fix in macOS.
+ - BlupSheets API Node Fixes for real-time, now real-time & run trigger separated.
+ - Fix for another File Re-opens i.e. previously not loading canvases & nodes.
+ - Fix Vidoe Url launch on clicking anywhere in Blup
