@@ -1,3 +1,50 @@
+# 1.03
+(26 June 2023)
+
+### Backend SQL Updates
+ - Added Right Click Menu to Backend SQL Item
+ - Add Right Click menu to Backend Head
+ - Fixed UI for SQL Code Editor Right Click Menu
+ - Delete dialog UI Fixed.
+### Backend Sheets Update
+ - Delete dialog UI Fixed.
+ - Some minor bugs related to UI fixed. 
+### Null safety Updates
+ - The project is migrated to null safety, now the build generated is built with null safety.
+ - b_dep migrated to null safety.
+### Version Upgrade: 
+Flutter version updated to [3.10.5](https://storage.googleapis.com/flutter_infra_release/releases/stable/macos/flutter_macos_3.10.5-stable.zip)
+### BlupDesigner & BlupLightning Updates
+ - GRPC-related code removed
+ - Uninstall Library button is added, and now library can be uninstalled.
+
+
+# 1.02
+(9 June 2023)
+**New Design for Sheets:** Experience a fresh and modern design for Backend Sheets.
+
+**About Dialog:** Access essential information about Blup through the new About dialog.
+
+**Check for Updates:** Stay updated with the latest Blup features and improvements with the added Check for Updates functionality.
+
+### General Bug Fixes
+ - Update Dialog per Session: Update dialog will now appear only once every session.
+ - Version Number in About Fix: Resolved the problem related to the display of the correct version number in the About section.Wid Lib Widget 
+ - When Dragging Fix: Fixed the issue where the Wid Lib widget was not functioning correctly during dragging.
+ - Wid Lib Widget Auto Deleting Fix: Corrected the auto-deleting behavior of the Wid Lib widget.
+ - Multiplier in BL Change Form: Adjusted the multiplier in the BL change form from 20 to 30.
+ - Swapping of BL & BS: Implemented the ability to easily swap between BL and BS.
+ - Property Alignment Color Fixes: Fixed color inconsistencies related to property alignment panel.
+ - Resize Panels BL Fix: Addressed the issue with resizing panels in BL.
+
+### Dashboard Bug Fixes:
+ - Back Button in Select Plane Screen: Added a back button for improved navigation in the Select Plane screen.
+ - Dashboard Grey Screen Issue Fix: Resolved the occurrence of a grey screen issue on the dashboard.
+ - Log Out Button in Account Settings: Included a log out button in the Account Settings section for added convenience.
+ - App Name Coming in 2 Lines: Resolved the issue where the app name appeared in two lines in the "Select path to save" section.
+ - Save File If Same File Exists: Implemented a counter mechanism to ensure proper file saving when a file with the same name already exists.
+
+
 # 1.01
 (29 May 2023)
  - New UI for Blupsheets SQL.
