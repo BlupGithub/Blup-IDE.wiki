@@ -1,3 +1,19 @@
+# 1.04
+(10 July 2023)
+
+### Backend SQL Updates
+ - Select Row & column by arrow keys.
+ - Edit the field by Enter Key. 
+### Code Gen Fixes
+ - SharedPreferrences node code gen fixes.
+ - Insert Code node fixed for nullable variables.
+ - File picker Node code gen fixes.
+### BlupDesigner & BlupLightning Updates
+ - Install Command Line Tools UI Fixed.
+### Login Fixes
+ - Dial code Fixes & phone no length fixes.
+### Web Release enabled.
+
 # 1.03
 (26 June 2023)
 
