@@ -1,3 +1,30 @@
+# 1.05
+(24 July 2023)
+
+ - Project Dependencies Updated
+ - Flutter SDK updated to [3.10.6](https://storage.googleapis.com/flutter_infra_release/releases/stable/macos/flutter_macos_3.10.6-stable.zip)
+ - Min Window Size Width changed from 500 to 768.
+ - On-Page Select from Layers & Pages panel, now page moves to enter
+ - Help Tip for rect & text comes with New UI
+ - Remove SDK Binaries added in Menu under Blup
+ - Project id added in project Settings, now user can see their project id.
+ - Locked Release for App underpricing
+ - Pricing added
+
+### Dashboard Updates
+ - Add Permanent delete & restore functionality.
+ - Change Text in Project Options from Archived project to Delete project.
+ - Fix all overflows from images and containers
+ - Dropdown to select mobile or mobile+web not working correctly UI-wise in windows
+ - Apply ImageFilter properties in the below tag images.
+ - Change the Blup Pro card color to a purple gradient as shown in the UI
+ - Some fonts are not coming, in price cards, and some alignment issues in inside elements.
+ - The photo of mobile and mobile+web, resize it i.e. make it responsive, shrink it down when width decreases.
+ - Text align center for all the sliders, ex: monthly and annual sliders, align text in the center.
+ - Change the color of the loader in submit button from black to white.
+ - Align the bottom images accurately, make them responsive
+
+
 # 1.04
 (10 July 2023)
 
