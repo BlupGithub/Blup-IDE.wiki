@@ -1,4 +1,4 @@
-# 1.06
+# 1.07
 (07 August 2023)
  - New Shortcuts Added.
 
