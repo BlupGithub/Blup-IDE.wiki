@@ -1,3 +1,33 @@
+# 1.06
+(07 August 2023)
+ - New Shortcuts Added.
+
+   | Functionality | Shortcuts |
+   |-----|-----|
+   | Open/Close Logics | CMD (in macOS) or Ctrl(in Windows) + 1 |
+   | Open/Close Backend | CMD (in macOS) or Ctrl(in Windows) + 2 |
+   | Open/Close Pages Panel | CMD (in macOS) or Ctrl(in Windows) + 8 |
+   | Open/Close Layers Panel | CMD (in macOS) or Ctrl(in Windows) + 9 |
+
+ - Tutorial Coach added to Dashboard to make the user flow better
+ - Logics Performance improvements with large no of nodes in Multiple Pages
+ - Performance Improvements in Backend.
+ - Help Settings come with the menu.
+   - Help Center
+   - Submit Feedback
+   - Ask the community
+   - Youtube videos
+   - Keyboard shortcuts
+ - Keyboard Shortcuts overlay to learn about all shortcuts in blup.
+ - Upgrade plans functionality added under Publish Button.
+
+### Bug Fixes- 
+ - Auto Update crashes the application.
+ - Restore the project not working.
+ - when creating new project file not working right.
+ - Simple Http node not working (The argument type 'Uri?' can't be assigned to the parameter type 'Uri' because 'Uri?' is nullable and 'Uri' isn't.)
+
+
 # 1.05
 (24 July 2023)
 
