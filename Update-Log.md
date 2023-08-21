@@ -1,3 +1,14 @@
+# 1.08
+(21 August 2023)
+ - Smart Layout added for Groups
+ - Resize and open/close functionality added for layer/ Pages Panel.
+ - Resize and open/close functionality added for Property Panel.
+
+### Bug Fixes- 
+ - Gradients are not working
+ - Run Trigger not connected to the print node is not running under build.
+ - On Project Init, Logics Tab not showing the page name.
+
 # 1.07
 (07 August 2023)
  - New Shortcuts Added.
