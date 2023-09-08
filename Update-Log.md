@@ -1,3 +1,19 @@
+# 1.09
+(8 September 2023)
+ - Learn UI in Blup Dashboard Added
+ - Google Services JSON picker UI red-design
+### Bugs: 
+ - Edit App Icon fix in project details
+ - Font Fix in Blup.
+ - ListView CodeGen-related bug fixes.
+ - BD & BL: Text field not retaining text when filled in another text field.
+ - BL: Map without Run trigger not working | Needs to be tested more. | Also, on connection it turn
+ - BD: Right-click on an element without first left-clicking on it, doesn't open the correct menu options.
+ - BD: linear and other gradients value not changing.
+ - BL: Run trigger of "print", "map" etc not working without connecting it with 
+ - BL: concat node error in codegen 
+ - BD: Add the Page Name to the heading of the page canvas.
+
 # 1.08
 (21 August 2023)
  - Smart Layout added for Groups
