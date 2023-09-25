@@ -1,3 +1,31 @@
+# 1.10
+(25 September 2023)
+ - Date Picker Property Panel Fix
+ - Time Picker Property Panel Fix
+ - Code Editor with new UI
+ - Tutorial Coach added for Blup
+ - Hover Description UI re-designed in Editor
+ - Mini Map added in Logics
+ - Fix UI for Editor & Video Player, now video player opens in a new window.
+ - Icon Picker redesigned.
+
+**Bugs**
+ - Some Figma Frames not importing in the Blup File
+ - Import Figma Help ToolTip Added.
+ - Image dop fix in Image picker.
+ - Generate APK fix in Windows for the blup project files
+ - [Color Picker] opacity percentage not increasing/ decreasing by arrow up/down keys.
+ - BL: ListView CodeGen | Not working 
+ - Save Template [Logics] not saving
+ - Logics Name of a node is not saving if it is in an integer node.
+ - Logics - Merge output not working
+ - Package Id Related Fixes
+ - Logics Node Set & Get global var fixes
+ - New Material Icons in Icon Picker
+ - DropDownMenu widget options property added. 
+ - CupertinoActivityIndicator added in Insert->Componenets 
+ - Search implemented in Insert->Componenets
+
 # 1.09
 (8 September 2023)
  - Learn UI in Blup Dashboard Added
