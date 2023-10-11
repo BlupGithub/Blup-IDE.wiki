@@ -1,3 +1,44 @@
+# 1.11
+**(11 October 2023)**
+
+**Blup Designer & Logics**
+ - Fixed NodePoints Code generation for all Widget Library Components.
+ - Fixed Property panel UI for all  Widget Library Components.
+ - Now, Different Borders can be applied from all sides.
+ - Now, In Icon Widget the weight, fill, grade, and optical size can be applied.
+ - Borders can be drawn to be inside, outside, and center.
+
+**Backend:**
+ - When no table is present, "Add New Table" Widget is added. 
+ - AWS Lambda fix for new table creation, when a new user logs in for the first time. Users table automatically created.
+ - AWS Lambda fix for creation of new rows in the table(Error fix)
+ - Empty state for B not showing when no table is present fix.-
+
+**Blup Dashboard:**
+ - The "Open Project" button was added to open a blup file directly from the blup dashboard. 
+
+**Code Editor**
+ - Right-click menu added in a code editor  with items below
+   - Go to Declaration
+   - Go to Usages
+   - Copy
+   - Paste
+   - Cut
+   - Find in Files
+   - Replace in Files
+   - Reformat Code
+   - Reformat Code 'dart format'
+   - Add Package (Pub.dev)
+ - Go to Declaration added through ctrl + click.
+ - Go to Usages through ctrl + click for base word.
+ - Right-click menu fixes in a File Explorer with items below
+ - Add a new File & new dart file separately
+ - Add an error for the new file, and the new folder exists
+ - Error for copy, paste files
+ - Hide Optimize/ Run all test file
+ - Show the file path on the hover tab- 
+ - Upgrade UI with new Code Editor UI-
+
 # 1.10
 (25 September 2023)
  - Date Picker Property Panel Fix
