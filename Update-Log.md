@@ -5,7 +5,8 @@
  - Fixed NodePoints Code generation for all Widget Library Components.
  - Fixed Property panel UI for all  Widget Library Components.
  - Now, Different Borders can be applied from all sides.
- - Now, In Icon Widget the weight, fill, grade, and optical size can be applied.
+ - Now, the weight, fill, grade, and optical size can be applied in Icon Widget.
+ - Font Family, Font Weight, and font Size redesign UI.
  - Borders can be drawn to be inside, outside, and center.
 
 **Backend:**
