@@ -1,3 +1,15 @@
+# 1.12
+**(26 October 2023)**
+ - Text Height or width not increasing and decreasing when Auto Width & FixedSize.
+ - Toolbar UI fixed with new UI
+ - Some Release Bug Fixes
+ - Backend - Create New Table Widget Added
+ - Blup Top Menu UI fixed.
+ - Property Panel Glitch fix.
+ - Duplicating using shift key fixed.
+ - Fonts Loading Fixed.
+
+
 # 1.11
 **(11 October 2023)**
 
