@@ -1,3 +1,6 @@
+# 1.13
+**(15 November 2023)**
+
 # 1.12
 **(26 October 2023)**
  - Text Height or width not increasing and decreasing when Auto Width & FixedSize.
