@@ -1,4 +1,23 @@
 # 1.13
+**(23 November 2023)**
+
+- Some Internal Bug Fixes
+
+**Blup Login Bug Fixes**
+ - The phone number validation removed as it is not working with some countries.
+
+**Design**
+ - All Google Fonts added in font picker using more.
+ - Install Command LineTools Dialog Fixed for macOS.
+
+**Backend Bug Fixes**
+ - Search functionality in Sheets Fixed
+ - Right Click Menu is vanishing in Sheets.
+ - Save SQL functionality not working correctly fixed.
+
+
+
+# 1.13
 **(15 November 2023)**
  - Some Bug Fixes.
 
