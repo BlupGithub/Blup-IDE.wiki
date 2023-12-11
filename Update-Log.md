@@ -1,3 +1,51 @@
+# 1.16
+**(11 December 2023)**
+
+**Blup Features**
+ - Blup Design, now only shows only 1 page by default 
+ - To Show all pages use View All Pages in Page/Layer Panel.
+ - Developer Mode  added in Blup Top Menu
+   - Download Code for Blup Pro Added
+ - Border Property Added features
+   - Now, users can apply Border Inside, Outside, and Center
+   - Now, the user can apply Dotted Border with Cap and Dash
+   - Now, the user can apply a non-uniform Border.
+ 
+**Blup Bugs Fixes**
+ - Text Bug Fixes.
+   - Vertical Align Implemented
+   - Multiline Fix
+   - Defatult Min font size set to 9.
+ - Navigation Add UI Fixes.
+ - Add Pages to Page List UI Fixes.
+ - BS Uploader Node adds filenames as a new node point.
+ - Change Font From Property Panel to Says Active 
+ - The home page deletes the Button Disabled.
+ - Fix Upgrade Plans Dialog should come one-time when clicking to upgrade pro.
+ - File Menu Button Fixed
+ - Change Font From Property Panel to Says Active
+ - The home page deletes the Button Disabled.
+
+**Blup Dashbaord Fixes**
+ - A back button was added, to go back to the recently opened project.
+ - Update Plans Implemented.
+ - New UI Implemented.
+ - Project Menu Fixes.
+
+**Editor bugs Fixes**
+ - While writing code, suggestions, and errors must be corrected in real time.
+ - On hitting enter between brackets, a new line must be added with a proper indent.
+ - Auto Import fixes for other variables	 
+ - Fixing self-import and import for custom files	 
+ - Error line showing on the file explorer, when an error is present in the file.
+ - Rename file folder bug
+ - File not deleting from original path, when cut
+ - Go to pop-up fixed
+ - Cut file color fixed
+ - Deselecting file enabled
+	   
+
+
 # 1.14
 **(23 November 2023)**
 
