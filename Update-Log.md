@@ -1,5 +1,5 @@
 # 1.16
-**(11 December 2023)**
+**(12 December 2023)**
 
 **Blup Features**
  - Blup Design, now only shows only 1 page by default 
