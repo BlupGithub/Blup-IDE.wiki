@@ -1,3 +1,32 @@
+# 1.17
+**(23 December 2023)**
+
+**Blup Features**
+ - Add pub get and pub upgrade functionalities added in the Logics Console.
+ - Locking Blup Phase - 1 
+    - [Design] After 3 Pages in Design you need **Basic** plan.
+    - [Logics] Custom code in pages other than Home page you need **Basic** plan.
+    - [Logics] Custom coding after 10 Pages you need **Pro** plan.
+    - [Logics] For accessing 3rd Party SDK Integration from (Pub.dev) you need **Basic** plan.
+
+**Blup Bug Fixes**
+ - Set as Home Page Code Gen Fixed.
+ - Enter the Key added in Text Property
+ - Font color Fixed for Default-Roboto.
+ - Fix BoxShadow not removing.
+ - Fix CodeGen for Border.
+ - Move Across Canvas Fixed.
+ - Property Editor Spacing DropDown Overlays Text Fixed
+ - Smart Layout Component Copy Paste Fixed.
+ - Save Page Name fixed it is not saving previously, that are not on UI
+ - Page Heading Adding Page Settings for internal use right now.
+ - On Select Tab in Logics, it will automatically switch to Design and vice-versa. 
+ - Web code gen fixed, for large width.
+ - Page Property Panel For Grid Fixed.
+ - Deleted Pages undo not working properly
+ - Deleted Projects are not deleted and can be accessed again by creating a new project with the same name.
+
+
 # 1.16
 **(12 December 2023)**
 
