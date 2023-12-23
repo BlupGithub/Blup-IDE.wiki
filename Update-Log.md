@@ -29,7 +29,7 @@
 **Editor bugs Fixes**
  - Backspace Bug Fix.
 
-**Other*
+**Other**
  - Flutter upgrade to 3.16.5
  - Some internal Upragations.
 
