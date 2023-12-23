@@ -26,6 +26,12 @@
  - Deleted Pages undo not working properly
  - Deleted Projects are not deleted and can be accessed again by creating a new project with the same name.
 
+**Editor bugs Fixes**
+ - Backspace Bug Fix.
+
+**Other*
+ - Flutter upgrade to 3.16.5
+ - Some internal Upragations.
 
 # 1.16
 **(12 December 2023)**
