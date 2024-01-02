@@ -211,7 +211,7 @@
 (8 September 2023)
  - Learn UI in Blup Dashboard Added
  - Google Services JSON picker UI red-design
-### Bugs: 
+**Bugs**
  - Edit App Icon fix in project details
  - Font Fix in Blup.
  - ListView CodeGen-related bug fixes.
@@ -229,7 +229,7 @@
  - Resize and open/close functionality added for layer/ Pages Panel.
  - Resize and open/close functionality added for Property Panel.
 
-### Bug Fixes- 
+**Bug Fixes**
  - Gradients are not working
  - Run Trigger not connected to the print node is not running under build.
  - On Project Init, Logics Tab not showing the page name.
@@ -257,7 +257,7 @@
  - Keyboard Shortcuts overlay to learn about all shortcuts in blup.
  - Upgrade plans functionality added under Publish Button.
 
-### Bug Fixes- 
+**Bug Fixes**
  - Auto Update crashes the application.
  - Restore the project not working.
  - when creating new project file not working right.
@@ -277,7 +277,7 @@
  - Locked Release for App underpricing
  - Pricing added
 
-### Dashboard Updates
+**Dashboard Updates**
  - Add Permanent delete & restore functionality.
  - Change Text in Project Options from Archived project to Delete project.
  - Fix all overflows from images and containers
