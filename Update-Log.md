@@ -10,6 +10,8 @@
  - [Windows] Fonts having special chars are not able to save font files and build the app.
  - [Import from Figma] Images are not saving if having a large amount of data
  - List View bugs of image transparency not getting a correct value.
+ - Blup Lock-In according to prices bug fixes.
+ - Import and Export from blupx file bug Fixes.
 
 
 # 1.18 & 1.19 & 1.20 & 1.21
