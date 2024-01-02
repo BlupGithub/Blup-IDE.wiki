@@ -294,36 +294,36 @@
 # 1.04
 (10 July 2023)
 
-### Backend SQL Updates
+**Backend SQL Updates**
  - Select Row & column by arrow keys.
  - Edit the field by Enter Key. 
-### Code Gen Fixes
+**Code Gen Fixes**
  - SharedPreferrences node code gen fixes.
  - Insert Code node fixed for nullable variables.
  - File picker Node code gen fixes.
-### BlupDesigner & BlupLightning Updates
+**BlupDesigner & BlupLightning Updates**
  - Install Command Line Tools UI Fixed.
-### Login Fixes
+**Login Fixes**
  - Dial code Fixes & phone no length fixes.
-### Web Release enabled.
+**Web Release enabled.**
 
 # 1.03
 (26 June 2023)
 
-### Backend SQL Updates
+**Backend SQL Updates**
  - Added Right Click Menu to Backend SQL Item
  - Add Right Click menu to Backend Head
  - Fixed UI for SQL Code Editor Right Click Menu
  - Delete dialog UI Fixed.
-### Backend Sheets Update
+**Backend Sheets Update**
  - Delete dialog UI Fixed.
  - Some minor bugs related to UI fixed. 
-### Null safety Updates
+**Null safety Updates**
  - The project is migrated to null safety, now the build generated is built with null safety.
  - b_dep migrated to null safety.
-### Version Upgrade: 
+**Version Upgrade**
 Flutter version updated to [3.10.5](https://storage.googleapis.com/flutter_infra_release/releases/stable/macos/flutter_macos_3.10.5-stable.zip)
-### BlupDesigner & BlupLightning Updates
+**BlupDesigner & BlupLightning Updates**
  - GRPC-related code removed
  - Uninstall Library button is added, and now library can be uninstalled.
 
@@ -336,7 +336,7 @@ Flutter version updated to [3.10.5](https://storage.googleapis.com/flutter_infra
 
 **Check for Updates:** Stay updated with the latest Blup features and improvements with the added Check for Updates functionality.
 
-### General Bug Fixes
+**General Bug Fixes**
  - Update Dialog per Session: Update dialog will now appear only once every session.
  - Version Number in About Fix: Resolved the problem related to the display of the correct version number in the About section.Wid Lib Widget 
  - When Dragging Fix: Fixed the issue where the Wid Lib widget was not functioning correctly during dragging.
@@ -346,7 +346,7 @@ Flutter version updated to [3.10.5](https://storage.googleapis.com/flutter_infra
  - Property Alignment Color Fixes: Fixed color inconsistencies related to property alignment panel.
  - Resize Panels BL Fix: Addressed the issue with resizing panels in BL.
 
-### Dashboard Bug Fixes:
+**Dashboard Bug Fixes**
  - Back Button in Select Plane Screen: Added a back button for improved navigation in the Select Plane screen.
  - Dashboard Grey Screen Issue Fix: Resolved the occurrence of a grey screen issue on the dashboard.
  - Log Out Button in Account Settings: Included a log out button in the Account Settings section for added convenience.
