@@ -1,3 +1,17 @@
+# 1.22
+**(2 January 2024)**
+
+**Blup Features**
+ - Now, you can directly pair your Android device on wifi and, install build through wifi. Just go to Select device dialog -> click on wifi icon and start pairing on wifi and, after that wifi paired device will be on the devices list.
+ - Now, you can apply transparency to Images. 
+ - Sentry added to get all issues in the user app.
+
+**Blup Bugss**
+ - [Windows] Fonts having special chars are not able to save font files and build the app.
+ - [Import from Figma] Images are not saving if having a large amount of data
+ - List View bugs of image transparency not getting a correct value.
+
+
 # 1.18 & 1.19 & 1.20 & 1.21
 **(26 December 2023)**
  - Internal Build Bug Fixes.
