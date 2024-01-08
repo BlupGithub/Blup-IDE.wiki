@@ -1,3 +1,14 @@
+# 1.23
+**(8 January 2024)**
+
+**Blup Features**
+ - Dark Mode added for Blup.
+
+**Blup Bugss**
+ - Logics Right-click menu fixes for free Plan Users as its not allowing to add Node.
+ - Some Null Check Error Fixes.
+
+
 # 1.22
 **(2 January 2024)**
 
