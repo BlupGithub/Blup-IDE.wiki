@@ -4,7 +4,7 @@
 **Blup Features**
  - Dark Mode added for Blup.
 
-**Blup Bugss**
+**Blup Bugs**
  - Logics Right-click menu fixes for free Plan Users as its not allowing to add Node.
  - Some Null Check Error Fixes.
 
@@ -17,7 +17,7 @@
  - Now, you can apply transparency to Images. 
  - Sentry added to get all issues in the user app.
 
-**Blup Bugss**
+**Blup Bugs**
  - [Windows] Fonts having special chars are not able to save font files and build the app.
  - [Import from Figma] Images are not saving if having a large amount of data
  - List View bugs of image transparency not getting a correct value.
