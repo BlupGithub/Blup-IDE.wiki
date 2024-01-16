@@ -1,3 +1,25 @@
+# 1.24
+**(16 January 2024)**
+
+
+**Blup Dashboard**
+ - Dark Mode enabled 
+   - To enable go to help on the top right and check dark Mode to enable
+ - Invoices, available plans, and subscriptions dashboard added in settings.
+
+**Blup Features**
+ - Performance Fixes.
+ - Layer Blur added for Rectangle.
+ - App Build Performance fixes.
+ - Lock-in AI for sheets and editor
+
+**Blup Bugs**
+ - Right-click menu fix when right-click on the layer panel on the item.
+ - Some Null Check Error Fixes.
+ - Get Global Variable Node Error Fix not showing variables.
+ - Some Performance Fixes.
+
+
 # 1.23
 **(8 January 2024)**
 
