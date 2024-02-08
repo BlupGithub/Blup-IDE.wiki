@@ -14,6 +14,10 @@
    - When text is inside a listview, some properties are coming or applying like color, size, etc. 
  - Some cursors-related bug fixes like cross, text, etc.
  - Gradient-related bug fixes.
+ - Shortcut keys not working properly in a code editor
+ - The back button not working properly in the code editor add packages menu
+ - The delete button not working properly in QT Ai and prompt-generated code appears at the top of the editor
+ - Delete project not working properly in Windows
 
 # 1.25
 **(20 January 2024)**
