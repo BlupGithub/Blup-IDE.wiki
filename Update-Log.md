@@ -10,9 +10,10 @@
 **Blup Bugs**
  - Figma Bug Fixes & import-related improvements.
  - Some ListView-related bugs Fixes
-   - When rectangle is inside a listview, some properties are not coming or updating like Shadoe, Layer Blur, and etc,
+   - When the rectangle is inside a listview, some properties are not coming or updating like Shadoe, Layer Blur, and etc,
    - When text is inside a listview, some properties are coming or applying like color, size, and etc. 
- - Some cursors related bugs fixes like cross, text, etc.
+ - Some cursors-related bug fixes like cross, text, etc.
+ - Gradient-related bug fixes.
 
 # 1.25
 **(20 January 2024)**
