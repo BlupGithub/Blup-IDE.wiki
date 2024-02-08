@@ -1,3 +1,19 @@
+# 1.26
+**(8 Feburary 2024)**
+ - In Text Properties, Text More Options added that have properties:
+    - Line: LineThrough, Underline, Overline, and normal.
+    - Overflow: Clip, fade, ellipse, and normal.
+    - Case: Uppercase, lowercase, sentence case, and normal.
+ - Multi-platform is enabled on blup. Now, user can build same app for web and mobile as well,
+   User can add multiple breakpoints for an app. 
+
+**Blup Bugs**
+ - Figma Bug Fixes & import-related improvements.
+ - Some ListView-related bugs Fixes
+   - When rectangle is inside a listview, some properties are not coming or updating like Shadoe, Layer Blur, and etc,
+   - When text is inside a listview, some properties are coming or applying like color, size, and etc. 
+ - Some cursors related bugs fixes like cross, text, etc.
+
 # 1.25
 **(20 January 2024)**
  - Some internal Bug fixes. 
