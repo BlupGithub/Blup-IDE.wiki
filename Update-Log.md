@@ -4,14 +4,14 @@
     - Line: LineThrough, Underline, Overline, and normal.
     - Overflow: Clip, fade, ellipse, and normal.
     - Case: Uppercase, lowercase, sentence case, and normal.
- - Multi-platform is enabled on blup. Now, user can build same app for web and mobile as well,
-   User can add multiple breakpoints for an app. 
+ - Multi-platform is enabled on blup. Now, users can build the same app for web and mobile as well,
+   Users can add multiple breakpoints for an app. 
 
 **Blup Bugs**
  - Figma Bug Fixes & import-related improvements.
  - Some ListView-related bugs Fixes
-   - When the rectangle is inside a listview, some properties are not coming or updating like Shadoe, Layer Blur, and etc,
-   - When text is inside a listview, some properties are coming or applying like color, size, and etc. 
+   - When the rectangle is inside a listview, some properties are not coming or updating like Shadoe, Layer Blur, etc,
+   - When text is inside a listview, some properties are coming or applying like color, size, etc. 
  - Some cursors-related bug fixes like cross, text, etc.
  - Gradient-related bug fixes.
 
