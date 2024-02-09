@@ -1,3 +1,8 @@
+# 1.27
+**(9 Feburary 2024)**
+ - Feedback Dialog and Update Dailog Dark Mode Implemented.
+ - Text Style parsing error fixed when using text field.
+
 # 1.26
 **(8 Feburary 2024)**
  - In Text Properties, Text More Options added that have properties:
