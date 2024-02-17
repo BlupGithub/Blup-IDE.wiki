@@ -1,3 +1,7 @@
+# 1.28
+**(18 Feburary 2024)**
+ - Updating.....
+
 # 1.27
 **(9 Feburary 2024)**
  - Feedback Dialog and Update Dailog Dark Mode Implemented.
