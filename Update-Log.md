@@ -1,11 +1,23 @@
 # 1.28
 **(18 Feburary 2024)**
- - Updating.....
+ - Copy Fill and Paste Fill feature added. Now users can copy fill from one widget and apply to any other widget.
+
+**Blup Bugs**
+ - Dark mode implemented for some left UI and dialogs.
+ - Data Parsing Error for DropDown Properties.
+ - App Master Parsing Data Error.
+ - On-Page Change, sometimes all widgets in pages get selected.
+ - Now, changing a page takes less time, and performance for page change improves.
+ - Code Generation for Shared Preferences generates an error.
+ - Arrow Left and right movement in the textbox fixed.
+ - Code Generation for Go Back until fixed.
+ - In the code editor, self-import is added.
+ - In the code editor, pops are not clearing while typing.
 
 # 1.27
 **(9 Feburary 2024)**
  - Feedback Dialog and Update Dailog Dark Mode Implemented.
- - Text Style parsing error fixed when using text field.
+ - Text Style parsing error fixed when using a text field.
 
 # 1.26
 **(8 Feburary 2024)**
