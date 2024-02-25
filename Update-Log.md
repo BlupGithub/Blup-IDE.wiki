@@ -1,3 +1,11 @@
+# 1.29
+**(26 February 2024)**
+ - Copy Properties and Paste Properties feature added. Now users can copy properties from one widget and apply them to any other widget.
+
+
+**Blup Bugs**
+ - Updating....
+
 # 1.28
 **(18 Feburary 2024)**
  - Copy Fill and Paste Fill feature added. Now users can copy fill from one widget and apply to any other widget.
