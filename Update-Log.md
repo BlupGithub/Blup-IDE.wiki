@@ -1,10 +1,17 @@
 # 1.29
 **(26 February 2024)**
  - Copy Properties and Paste Properties feature added. Now users can copy properties from one widget and apply them to any other widget.
+ - Select from Assets feature, now user can select images from assets that are already added to the project.
 
 
 **Blup Bugs**
- - Updating....
+ - Code gen for Right Side Run Trigger for Map Node in Logics.
+ - Guiding Lines fix for Vertical distance, on pressing the alt button and Snapping smoothness.
+ - Icons Selector not working when a user searches some icon and selects it.
+ - Local filtering, searching, and selecting fixed in Logics Right-click Menu.
+ - Scroll positions fixes in Logics Right-click Menu. 
+ - Node Map[Loigics] - Add/remove Key Pair fixes.
+
 
 # 1.28
 **(18 Feburary 2024)**
