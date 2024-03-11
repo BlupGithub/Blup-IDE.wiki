@@ -1,3 +1,18 @@
+# 1.30
+**(11 March 2024)**
+ - Loader added when changing page
+ - Code Generator widget added at bottom of Blup to show the state of code generation whether done or generating.
+
+
+**Blup Bugs**
+ - When **View All Pages** is Clicked, now approx 6 pages come in 1 line to provide a better view for all pages.
+ - When the page is not in UI and some of its widgets are fixed under the scrollable page and the code of these widgets is not correct.
+ - Add Assets Widget fixed for SVG images.
+ - Dragging in Logics Fixed, previously when dragging in Logics it also selected elements in Design from the background.
+ - Code Generation of Insert Widgets fixes for some properties when connected from node point in Logics.
+
+
+
 # 1.29
 **(26 February 2024)**
  - Copy Properties and Paste Properties feature added. Now users can copy properties from one widget and apply them to any other widget.
