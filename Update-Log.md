@@ -1,3 +1,27 @@
+# 1.31
+**(22 March 2024)**
+
+ - Editing of project files is enabled through Blup Code Editor.
+ - Now users,  having basic or pro plans can edit project plans.
+ - Blup Export file will also have all project files edited by a user so that they can be imported on any other system or by any other user.
+ - Added  🌐Connecting / 🌐Connected ✅ to show whether your system is connected to the internet or not.
+ - Now, Blup Top Bar in Middel shows the file name with the .blup extension as well.
+ - Settings Dialog added, it can be opened from Blup Menu Button-> Blup->Settings. This dialog Have options
+   - App Settings
+   - Splash Screen
+   - Google Maps
+   - Blup Settings
+   - Plans
+
+**Blup Bugs**
+ - If Project files are used on another system, then it will have a separate project created on that system for that user.
+ - Import from Figma fixes for alignment of children of imported frames having a smart layout 
+ - Import from Figma fixes for Text having a fixed size, and auto height.
+ - Import from Figma frame having only a background then it will be imported as a rectangle.
+ - Row and Column Widgets-related bug fixes.
+
+
+
 # 1.30
 **(11 March 2024)**
  - Loader added when changing page
