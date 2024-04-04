@@ -1,44 +1,22 @@
 # 1.32
 **(4 April 2024)**
 
-1. **Check for Updates Dialog**:
-   - The string displayed in the "Check for Updates" dialog has been fixed to accurately reflect the current version.
+ - The download and installation SDK process now features a fresh and updated user interface.
+ - Tooltips have been implemented to provide helpful guidance to users.
+ - Users can now test Blup with additional functionality through the newly added Blup Mini Plan.
+ - A flag has been introduced to improve the quality of imported designs from Figma.
+ - A new flag has been added to make app pages scrollable, which is particularly helpful when using text fields.
+ - The user interface (UI) of the App Settings dialog has been improved and fixed.
+ - The Eye Dropper tool now features a better UI design.
+ - [Logics] Local variables can now be accessed and modified using getter and setter nodes.
 
-2. **App Settings Dialog UI Fixes**:
-   - The user interface (UI) of the App Settings dialog has been improved and fixed.
+**Blup Bugs**
+ - The string displayed in the "Check for Updates" dialog has been fixed to accurately reflect the current version.
+ - When the user selects a color with the Eye Dropper, the cursor will now change to a basic shape.
+ - The issue with hot reload or hot restart not working during app building has been addressed.
+ - If a Socket exception occurs during app building, an automatic re-build process will be triggered.
+ - A bug related to the code editor when opening another project in the same window has been resolved.
 
-3. **Eye Dropper UI Enhancements**:
-   - The Eye Dropper tool now features a better UI design.
-
-4. **Eye Dropper Cursor Behavior**:
-   - When the user selects a color with the Eye Dropper, the cursor will now change to a basic shape.
-
-5. **Build Issues for Hot Reload/Hot Restart**:
-   - The issue with hot reload or hot restart not working during app building has been addressed.
-
-6. **Auto Re-Build on Socket Exception**:
-   - If a Socket exception occurs during app building, an automatic re-build process will be triggered.
-
-7. **Page Scrollability Flag**:
-   - A new flag has been added to make app pages scrollable, which is particularly helpful when using text fields.
-
-8. **High-Quality Image Import Flag**:
-   - A flag has been introduced to improve the quality of imported designs from Figma.
-
-9. **Blup Mini Plan**:
-   - Users can now test Blup with additional functionality through the newly added Blup Mini Plan.
-
-10. **Getter and Setter Nodes**:
-    - Local variables can now be accessed and modified using getter and setter nodes.
-
-11. **Tooltips for User Guidance**:
-    - Tooltips have been implemented to provide helpful guidance to users.
-
-12. **Code Editor Bug Fix**:
-    - A bug related to the code editor when opening another project in the same window has been resolved.
-
-13. **Download and Install UI Update**:
-    - The download and installation process now features a fresh and updated user interface.
 
 # 1.31
 **(22 March 2024)**
