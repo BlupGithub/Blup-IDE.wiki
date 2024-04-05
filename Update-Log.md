@@ -1,3 +1,8 @@
+# 1.33
+**(5 April 2024)**
+ - Blup Code Editor not opening bug fix.
+ - app build related bug fix.
+
 # 1.32
 **(4 April 2024)**
 
