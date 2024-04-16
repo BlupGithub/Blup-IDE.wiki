@@ -1,4 +1,4 @@
-# 1.33
+# 1.34
 **(16 April 2024)**
 
  - Performance improvements implemented for Font Picker.
