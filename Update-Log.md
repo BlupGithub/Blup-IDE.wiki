@@ -1,4 +1,27 @@
 # 1.33
+**(16 April 2024)**
+
+ - Performance improvements implemented for Font Picker.
+ - Added SSL flag for downloading binaries in Windows for improved security.
+ - Re-updated SDK Binaries download functionality.
+ - Strikethrough now matches the color of the text in the Text Component.
+ - Re-updated the App Settings UI.
+ - Added Dark mode option in the run app and selection interface.
+ - Added Hand Tool feature.
+
+**Blup Bugs**
+ - Clicking on the home page in a new project no longer causes everything to disappear.
+ - The splash screen is now created only once and reused in subsequent builds.
+ - Fixed SHA-1 Key generation by adding a flag for AndroidDebugKey.
+ - File name changes are now reflected in the dashboard.
+ - Fixed bug preventing the Code Editor from opening.
+ - Resolved App Logo generation issue.
+ - Fixed issue in New Project selection when choosing the home page in Logics.
+ - Ensured the Play icon is enabled after native splash creation.
+ - Fixed Logics Panel movement on double-clicking the Debug Button.
+ - Fixed save templates functionality for decorations and SVGs not being added.
+
+# 1.33
 **(5 April 2024)**
  - Blup Code Editor not opening bug fix.
  - app build-related bug fix.
