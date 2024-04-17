@@ -1,5 +1,6 @@
 # 1.35
 **(17 April 2024)**
+
 **Blup Bugs**
  - Debug console copy enabled using key C
  - Template Drop Fix.
