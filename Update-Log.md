@@ -1,3 +1,11 @@
+# 1.35
+**(17 April 2024)**
+**Blup Bugs**
+ - Debug console copy enabled using key C
+ - Template Drop Fix.
+ - Copy and Paste the page fix.
+
+
 # 1.34
 **(16 April 2024)**
 
