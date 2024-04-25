@@ -1,8 +1,33 @@
 # 1.36
 **(25 April 2024)**
 
+ - Implemented Deleting Wire functionality: Users can now select wires by clicking or dragging on them, and then delete the selected wire by pressing the delete key or by right-clicking and selecting "remove wire.
+ - Added hug and fixed size features for Smart Layout: If set to hug, the layout will adjust its size according to its children. If set to fixed, the user can manually set the height or width of the Smart Layout.
+- Redesigned the Update Dialog UI.
+- Addressed Dark Mode issues affecting some UI elements in the ListView node and account details popup.
+
 **Blup Bugs**
-Working...
+- Added Loader for Edit Code and Download Code as with new implementation it takes time to generate internal files.
+- Code Generation will not show if SDK Binaries do not exist.
+- [Dashboard] Tutorial Coach for Blup Dashboard position fix.
+- [Dashboard] Rectified an occasional problem where clicking on "Edit project" in Blup Dashboard wouldn't display anything.
+- [Design] Addressed an issue where the Camera Widget Library size was not being saved.
+- [Design] Fixed the inability of users to apply inner shadow.
+- [Design] Corrected an issue where applying border-radius to a Rectangle inside ListView using the property panel was not functioning.
+- [Design] Fixed a problem where changing the border side would remove the gradient.
+- [Design] Not able to apply Cap for the dashed border.
+- [Design] App Logo not saving from Blup Dashboard.
+- [Design] Elements on Pasteboard not showing on Layers Panel.
+- [Design] Page Name changes not saving.
+- [Design] Added a fix for the Expired token used in importing Figma design.
+- [Logics] Error Parser Node to parse errors from HTTP node or Sheets API node.
+- [Logics] Resolved an issue with the List Node not saving the run-trigger.
+- [Logics] Fixed an issue where the run-trigger on select nodes by dragging had a higher width than intended.
+- [Logics] Fixed code generation issues for multi-hooks from a single node point through the node.
+- [Sheets] BlupSheets API renamed to Sheets API.
+- [Sheets] When Deleting a column, it shows other columns deleted in UI.
+- [Editor] Cursor position fixes for the enter key and delete key.
+- [Editor] Sometimes, pressing the delete key distorts all text.
 
 # 1.35
 **(17 April 2024)**
