@@ -1,3 +1,7 @@
+# 1.37
+**(29 April 2024)**
+- Some Internal Bug Fixes
+
 # 1.36
 **(25 April 2024)**
 
