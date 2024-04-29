@@ -1,12 +1,12 @@
 # 1.36
 **(25 April 2024)**
-
+**New Functionalities**
  - Implemented Deleting Wire functionality: Users can now select wires by clicking or dragging on them, and then delete the selected wire by pressing the delete key or by right-clicking and selecting "remove wire.
  - Added hug and fixed size features for Smart Layout: If set to hug, the layout will adjust its size according to its children. If set to fixed, the user can manually set the height or width of the Smart Layout.
 - Redesigned the Update Dialog UI.
 - Addressed Dark Mode issues affecting some UI elements in the ListView node and account details popup.
 
-**Blup Bugs**
+**Bugs Fixes**
 - Added Loader for Edit Code and Download Code as with new implementation it takes time to generate internal files.
 - Code Generation will not show if SDK Binaries do not exist.
 - [Dashboard] Tutorial Coach for Blup Dashboard position fix.
