@@ -1,8 +1,24 @@
 # 1.38
 **(8 May 2024)**
 
-Writing....
+**New Functionalities**
+ - Blup Dashboard animation direction for the tab changed from horizontal to vertical.
+ - Now, user can convert element(s) to listview if it is inside a group
+ - In Text, Now height and width always show and are disabled according to Text Wrap Type.
 
+**Bugs Fixes**
+ - Blup Dashboard Template fixes for thumbnails of templates.
+ - [Windows] Key Press is not working in Code Editor.
+ - [Logics] Code Gen of Double Helper function nodes for the run trigger.
+ - The user is not able to convert to un-listview using right-click menu fixes.
+ - [Windows] APIs not working fixed by adding HTTP overrides
+ - Group node code gen not working giving error.
+ - Layer Panel Selection inside a group elements fixes.
+ - [Windows] Doesn't save the correct Project Path while renaming it.
+ - Text inside listview, some properties not changing fixes
+   - Letter Spacing
+   - Line Height
+   - Text Wrap
 
 # 1.37
 **(29 April 2024)**
