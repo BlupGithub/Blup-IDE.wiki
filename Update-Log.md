@@ -2,36 +2,33 @@
 **(29 May 2024)**
 
 **New Functionalities**
- - **Import Export Project UI Changes**: When importing or exporting a project, the backend should also be included.
- - **Firebase Logic Nodes**:
-    - **Get Current User**: A new node to retrieve the current user information.
-    - **Sign in using email/phone no and password**: Another node for user authentication via email or phone number and password.
-    - **Sign up using email/phone no and password**: A node to handle user registration.
-    - **Sign out**: A node to log out the user.
- - **Cloud-based Development**: Users can now build projects in the cloud without downloading SDKs locally.
- - **Bottom Logging Section UI Changes**: Enhancements to the user interface for the bottom logging section.
- - **Group Border Radius**: Added the ability to apply border radius to groups.
- - **Figma Import**: Users can import properties from Figma.
- - **Property Hidden Fixes**:
-    - **Color, gradient, image, borders, box shadow, textColor**: These properties have been fixed.
- - **Smart Layout Alignment Fixes for Column Type**: Improvements in alignment for column-type smart layouts.
- - **Auto Spacing (Space Between)**: Added automatic spacing between elements.
- - **Hug and Fixed Size Properties**: These properties have been introduced.
- - **User Can Import from Figma Following Properties**:
-    - **Inner Shadow**
-    - **Layer Blur**
- - **Smart Layout Size Evaluation**:
+ - **Users can now build projects in the cloud without downloading SDKs locally.**
+ - When importing or exporting a project, the backend should also be included.
+ - Firebase Logic Nodes:
+    - Get Current User: A new node to retrieve the current user information.
+    - Sign in using email/phone no and password: Another node for user authentication via email or phone number and password.
+    - Sign up using email/phone no and password: A node to handle user registration.
+    - Sign out: A node to log out the user.
+ - Enhancements to the user interface for the bottom logging section.
+ - Added the ability to apply border radius to groups.
+ - Figma Import: Users can import properties from Figma.
+    - **Color, gradient, image, borders, box shadow, textColor, Inner Shadow, Layer Blur**.
+ - Auto Spacing (Space Between): Added automatic spacing between elements.
+ - Hug and Fixed Size Properties: These properties have been introduced.
+
+
+**Bugs Fixes**
+ - Duplicate values saving for widgets: This issue prevents saving and loading the same values for widgets.
+ - The color dropper tool is malfunctioning on Windows.
+ - The gradient color picker is not functioning as expected.
+ - The "Alt" key drag behavior needs fixing for both groups and smart layouts.
+ - Fix issues with ListView text regarding isTextSelectable and TextAlign: There are problems with text selection and alignment in the ListView component.
+ - Smart Layout Alignment Fixes for Column Type: Improvements in alignment for column-type smart layouts.
+  - Smart Layout Size Evaluation:
     - Changes in the height, width, or radius of smart layout children should not affect the smart layout itself.
     - When undoing the deletion of a smart layout child, the children should return to their correct positions.
     - The size of the smart layout should be correctly evaluated upon deletion or insertion of a child.
 
-
-**Bugs Fixes**
- - **Duplicate values saving for widgets**: This issue prevents saving and loading the same values for widgets.
- - **Color Dropper not working in Windows**: The color dropper tool is malfunctioning on Windows.
- - **Last Stop Gradient Color not picking**: The gradient color picker is not functioning as expected.
- - **Alt Drag Fix for Group and Smart Layout**: The "Alt" key drag behavior needs fixing for both groups and smart layouts.
- - **Fix issues with ListView text regarding isTextSelectable and TextAlign**: There are problems with text selection and alignment in the ListView component.
 
 
 
