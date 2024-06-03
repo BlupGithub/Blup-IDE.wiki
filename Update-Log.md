@@ -1,5 +1,5 @@
 # 1.39
-**(29 May 2024)**
+**(3 June 2024)**
 
 **New Functionalities**
  - **Users can now build projects in the cloud without downloading SDKs locally.**
