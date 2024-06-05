@@ -1,5 +1,5 @@
-# 1.40
-**(4 June 2024)**
+# 1.41
+**(5 June 2024)**
 
 **New Functionalities**
  - **Users can now build projects in the cloud without downloading SDKs locally.**
