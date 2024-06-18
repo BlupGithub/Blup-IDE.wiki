@@ -1,3 +1,8 @@
+# 1.43
+**(10 June 2024)**
+ - Internal Bugs Fixes & UI Related Fixes.
+
+
 # 1.42
 **(10 June 2024)**
  - Internal Bugs Fixes.
