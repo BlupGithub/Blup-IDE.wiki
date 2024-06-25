@@ -1,4 +1,4 @@
-# 1.43 & 1.43
+# 1.43 & 1.44
 **(18 June 2024)**
  - Internal Bugs Fixes & UI Related Fixes.
  - App Hanging Issue Fixes.
