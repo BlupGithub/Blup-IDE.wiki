@@ -1,12 +1,14 @@
-# 1.44
-**(25 June 2024)**
+# 1.45
+**(1 July 2024)**
  - Some Internal Bugs Fixes.
  - Text Font Weight Fix.
  - Drag-Drop Images Not Showing In Blup Fix.
 
-# 1.43
+# 1.44
 **(25 June 2024)**
  - Internal Bugs Fixes & UI Related Fixes.
+
+# 1.43
 **(18 June 2024)**
  - Internal Bugs Fixes & UI Related Fixes.
  - App Hanging Issue Fixes.
