@@ -1,6 +1,11 @@
 # 1.46
 **(8 July 2024)**
- - Edting....
+ - Image Cropper added, now user can directly crop the image and use that image in the rectangle widget.
+ - Image Picker UI Fixes.
+
+**Bugs Fixes**
+ - Some null check error fixes.
+ - Guiding lines fixes.
 
 # 1.45
 **(1 July 2024)**
