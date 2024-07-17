@@ -6,6 +6,7 @@
 **Bugs Fixes**
  - Some null check error fixes.
  - Guiding lines fixes.
+ - Undo Redo improved in Designer.
 
 # 1.45
 **(1 July 2024)**
