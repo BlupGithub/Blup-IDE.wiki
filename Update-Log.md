@@ -1,3 +1,11 @@
+# 1.47
+**(19 July 2024)**
+ - Some null check error fixes.
+ - Font Weight related bugs fixes.
+ - Undo Redo improvements in Designer.
+ - Some internal performance improvements.
+
+
 # 1.46
 **(8 July 2024)**
  - Image Cropper added, now user can directly crop the image and use that image in the rectangle widget.
