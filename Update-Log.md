@@ -1,3 +1,9 @@
+# 1.48
+**(26 July 2024)**
+ - Cloud Build time improved from 4 mins to 1.6 mins.
+ - Cloud Build now runs standalone separate from the desktop app.
+ - UI improved for the ongoing code generation process.
+
 # 1.47
 **(19 July 2024)**
  - Some null check error fixes.
