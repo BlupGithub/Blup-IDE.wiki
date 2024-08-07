@@ -1,5 +1,10 @@
-# 1.49
+# 1.50
 **(7 August 2024)**
+ - [Fix] Cloud Build not working for new users.
+ - Some app building UI improvements.
+
+# 1.49
+**(4 August 2024)**
  - Cloud Build Bug Fixes..
 
 # 1.48
