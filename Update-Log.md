@@ -1,3 +1,9 @@
+# 1.51
+**(11 August 2024)**
+ - [Fix] Logic panel's refresh fixes.
+ - Template panel is not opening
+ - Some code gen related fixes.
+
 # 1.50
 **(7 August 2024)**
  - [Fix] Cloud Build not working for new users.
