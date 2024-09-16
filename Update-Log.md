@@ -1,3 +1,8 @@
+# 1.52
+**(16 September 2024)**
+ - Realtime collaboration added, now multiple users can work together on same project.
+
+
 # 1.51
 **(11 August 2024)**
  - [Fix] Logic panel's refresh fixes.
