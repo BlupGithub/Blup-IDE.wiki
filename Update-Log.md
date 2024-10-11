@@ -1,17 +1,21 @@
+# 1.53
+**(12 October 2024)**
+ - The user on the "Mini" project plan cannot build an app.
+ - Sometimes users cannot use insert code in the "Mini" project plan.
+
 # 1.52
 **(16 September 2024)**
- - Realtime collaboration added, now multiple users can work together on same project.
-
+ - Realtime collaboration added, now multiple users can work together on the same project.
 
 # 1.51
 **(11 August 2024)**
  - [Fix] Logic panel's refresh fixes.
  - Template panel is not opening
- - Some code gen related fixes.
+ - Some code gen-related fixes.
 
 # 1.50
 **(7 August 2024)**
- - [Fix] Cloud Build not working for new users.
+ - [Fix] Cloud Build is not working for new users.
  - Some app building UI improvements.
 
 # 1.49
