@@ -1,3 +1,9 @@
+# 1.54
+**(21 October 2024)**
+ - iOS real devices will now appear in the devices panel.
+ - Updated UI for the configuration system dialog for Xcode and CocoaPods.
+ - Resolved null check error in code generation.
+
 # 1.53
 **(12 October 2024)**
  - The user on the "Mini" project plan cannot build an app.
